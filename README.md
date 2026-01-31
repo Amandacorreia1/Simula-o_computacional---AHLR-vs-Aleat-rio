@@ -1,0 +1,1 @@
+# Simula-o_computacional---AHLR-vs-Aleat-rio
